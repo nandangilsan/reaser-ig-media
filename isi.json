@@ -292,5 +292,53 @@
     "judul": "Reel: Basic atau oversized? (baru)",
     "caption": "Basic atau oversized?\n\nBasic jatuhnya lebih pas, dengan jahitan bahu di ujung bahu. Oversized lebih lebar, dengan bahu yang turun ke lengan.\n\nTabel ukurannya berbeda, jadi cek dulu sebelum pilih.\n\nKamu tim basic atau tim oversized? Tulis di komentar.",
     "jadwal": "2027-01-12 08:00"
+  },
+  {
+    "folder": "reel-kaos-lama",
+    "judul": "Reel: Kaos lama jangan dibuang",
+    "caption": "Kaos lama jangan langsung dibuang.\n\nMasih layak: cuci bersih, lalu kasih ke yang butuh.\nSudah pudar: jadikan baju tidur atau baju beres-beres.\nSudah sobek: potong jadi lap.\n\nKaos paling lama di lemarimu umurnya berapa tahun? Tulis di komentar.",
+    "jadwal": "2027-01-16 08:00"
+  },
+  {
+    "folder": "reel-deterjen",
+    "judul": "Reel: Deterjen makin banyak?",
+    "caption": "Deterjen lebih banyak belum tentu lebih bersih.\n\nPakai sesuai takaran di kemasan, jangan isi mesin terlalu penuh, dan bilas sampai bersih.\n\nKamu tim nakar atau tim tuang pakai perasaan?",
+    "jadwal": "2027-01-17 08:00"
+  },
+  {
+    "folder": "reel-kaos-basah",
+    "judul": "Reel: Kaos basah jangan didiamkan",
+    "caption": "Cucian selesai, jangan didiamkan.\n\nLangsung keluarkan, kibaskan, jemur berjarak, dan lipat setelah benar-benar kering.\n\nPernah lupa jemuran sampai berapa jam?",
+    "jadwal": "2027-01-18 08:00"
+  },
+  {
+    "folder": "reel-balik-kaos",
+    "judul": "Reel: Kenapa kaos dibalik?",
+    "caption": "Balik kaos sebelum dicuci.\n\nSisi luar dan sablon lebih sedikit kena gesekan, dan warnanya tidak langsung kena matahari waktu dijemur.\n\nKamu sudah biasa begini?",
+    "jadwal": "2027-01-19 08:00"
+  },
+  {
+    "folder": "reel-noda-kopi",
+    "judul": "Reel: Kena noda kopi",
+    "caption": "Kopi tumpah? Jangan digosok.\n\nTepuk, bilas air dingin dari belakang noda, kasih sedikit sabun, dan pastikan hilang sebelum disetrika.\n\nNoda apa yang paling sering mampir di kaosmu?",
+    "jadwal": "2027-01-20 08:00"
+  },
+  {
+    "folder": "reel-jemur-hitam",
+    "judul": "Reel: Jemur kaos hitam",
+    "caption": "Biar hitamnya awet lebih lama: balik kaosnya, jemur di tempat teduh berangin, dan angkat begitu kering.\n\nKaos hitammu masih hitam atau sudah abu-abu?",
+    "jadwal": "2027-01-21 08:00"
+  },
+  {
+    "folder": "reel-gantung-lipat",
+    "judul": "Reel: Gantung atau lipat?",
+    "caption": "Untuk simpan lama, kaos lebih aman dilipat.\n\nKalau digantung, pakai hanger lebar dan masukkan dari bawah.\n\nTim gantung atau tim lipat?",
+    "jadwal": "2027-01-22 08:00"
+  },
+  {
+    "folder": "reel-label-cuci",
+    "judul": "Reel: Arti label cuci",
+    "caption": "Arti 4 simbol cuci yang sering muncul:\n\nEmber: cara cuci, angka = batas suhu.\nSegitiga: pemutih, dicoret = jangan.\nKotak berisi lingkaran: mesin pengering.\nSetrika: titik makin banyak = makin panas.\n\nSimpan biar gampang dicek.",
+    "jadwal": "2027-01-23 08:00"
   }
 ]
